@@ -56,7 +56,7 @@ def test_wrong_url_returns_404(call):
 
 def test_get_user_3(call):
     r, secs = call("GET", "/users/3")
-    assert r.status_code == 500
+    assert r.status_code == 200
     assert secs < MAX_SECONDS
     user = r.json()
     assert user["id"] == 3
